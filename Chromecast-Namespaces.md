@@ -1,6 +1,6 @@
 So you've got SharpCaster running and decided it is time to add support to your favorite app. No worries, the following instructions will have you covered in exploring the possibilities.
 
-The following instructions require the use of the `Google Chrome browser`_ and the `Google Cast plugin`_.
+The following instructions require the use of the `Google Chrome browser` and the `Google Cast plugin`.
 
  * In Chrome, go to `chrome://net-internals/#capture`
  * Enable the checkbox 'Include the actual bytes sent/received.'
