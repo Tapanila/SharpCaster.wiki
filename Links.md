@@ -1,0 +1,1 @@
+* [Media Messages](https://developers.google.com/cast/docs/reference/messages#MediaData)
