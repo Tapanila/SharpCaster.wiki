@@ -2,8 +2,9 @@
 * Simplify the usage of SDK and support usage of example applications (Youtube and etc)
 
 **0.3.0**
-* Xamarin support (iOS and Android)
+* Xamarin support (iOS and Android) partially working
 
 **0.4.0**
-* .net core (Will have to wait until tooling is more ready)
-
+* Xamarin fully working
+* Better documentation
+* Prepare the SDK for semantic versioning
