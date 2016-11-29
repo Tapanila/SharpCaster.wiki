@@ -1,0 +1,1 @@
+Write here how the devicelocator works
