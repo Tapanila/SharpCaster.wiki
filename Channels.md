@@ -1,4 +1,3 @@
-# Channels
 Handles cast messages for a specific sender and namespace (it is a point to point communications channel). [More information](https://developers.google.com/cast/docs/reference/receiver/cast.receiver.CastChannel)
 
 Normally you do not talk directly with channels since you use Controllers.
